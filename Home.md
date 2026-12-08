@@ -1,5 +1,3 @@
-# Tau
-
 **Tau is a coding agent that lives in your terminal.** You ask for things like "explain this repo",
 "add tests" or "fix this stack trace"; Tau reads files, edits code, runs commands, and keeps a
 durable history of the session while it shows you what it is doing.
